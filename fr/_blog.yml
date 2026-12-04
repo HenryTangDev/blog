@@ -1,0 +1,30 @@
+# "thumbnail" are defined in each post metadata
+# make sure to optimize your "thumbnail" img with tinypng.com
+- local: open-llm-leaderboard-mmlu
+  date: June 23, 2023
+  tags:
+    - community
+    - research
+    - nlp
+    - evaluation
+    - open-llm-leaderboard
+    - leaderboard
+
+- local: open-llm-leaderboard-drop
+  date: December 1, 2023
+  tags:
+    - community
+    - research
+    - nlp
+    - evaluation
+    - open-llm-leaderboard
+    - leaderboard
+
+- local: evaluation-structured-outputs
+  guest: true
+  date: Apr 30, 2024
+  tags:
+    - evaluation
+    - collaboration
+    - research
+    - leaderboard

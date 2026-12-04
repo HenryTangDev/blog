@@ -3,7 +3,7 @@ title: "ControlNet in 🧨 Diffusers"
 thumbnail: /blog/assets/controlnet/thumbnail.png 
 authors:
 - user: sayakpaul
-- user: yiyixu
+- user: YiYiXu
 - user: patrickvonplaten
 ---
 
@@ -261,7 +261,7 @@ def image_grid(imgs, rows, cols):
     return grid
 ```
 
-Next, we define the input prompts and set a seed for reproducability.
+Next, we define the input prompts and set a seed for reproducibility.
 
 ```py
 prompt = ", best quality, extremely detailed"
